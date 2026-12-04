@@ -2,6 +2,8 @@
 
 > The efficient, reliable, and developer-friendly way to use the YouTube Transcripts API.
 
+[![Emerging in Awesome AI Agents](https://img.shields.io/badge/Emerging_in-Awesome_AI_Agents-0969da)](https://github.com/NipunaRanasinghe/awesome-ai-agents/blob/main/EMERGING.md)
+
 **Actor page:** [apify.com/johnvc/YoutubeTranscripts](https://apify.com/johnvc/YoutubeTranscripts?fpr=9n7kx3)
 **Input schema:** [apify.com/johnvc/YoutubeTranscripts/input-schema](https://apify.com/johnvc/YoutubeTranscripts/input-schema?fpr=9n7kx3)
 
